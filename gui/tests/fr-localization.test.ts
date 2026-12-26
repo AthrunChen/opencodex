@@ -270,6 +270,8 @@ const INTENTIONAL_ENGLISH = new Set<TKey>([
   // Inventing a synonym would also break the pair with the extract row, whose French label is
   // "Extraction".
   "memoryModels.consolidation",
+  // "Compression" is the exact ordinary French noun for usage-history compression.
+  "storage.ledger.compression",
 ]);
 
 function placeholders(value: string): string[] {
